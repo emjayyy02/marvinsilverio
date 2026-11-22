@@ -148,3 +148,5 @@ dist/
 # Local portfolio QA captures
 /portfolio-full-screenshot.png
 /portfolio-square-screenshot.png
+
+.qa
