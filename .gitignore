@@ -150,3 +150,16 @@ dist/
 /portfolio-square-screenshot.png
 
 .qa
+
+# Local-only: agent files and internal notes
+/.agents/
+/.codex/
+/docs/
+/qa/
+/portfolio-assistant/
+/SKILL.md
+/agents.md
+/DESIGN.md
+/PRODUCT.md
+/portfolio-generated.md
+/skills-lock.json
