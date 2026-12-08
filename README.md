@@ -2,7 +2,7 @@
 
 A personal portfolio built with React and TypeScript to present my work across workflow automation, AI-assisted systems, and frontend development. The site pairs a minimal, responsive interface with detailed project case studies and a browsable project archive.
 
-Visit the site here ---> marvinsilverio.vercel.app
+[![Visit Live Site](https://img.shields.io/badge/Visit_Live_Site-marvinsilverio.vercel.app-2ea44f?style=for-the-badge&logo=vercel&logoColor=white)](https://marvinsilverio.vercel.app)
 
 ## What’s inside
 
